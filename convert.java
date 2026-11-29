@@ -1,5 +1,3 @@
-package convert;
-
 import java.io.*;
 
 public class convert {
