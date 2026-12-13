@@ -3,10 +3,17 @@
     "configurations": [
         {
             "type": "java",
+            "name": "convert",
+            "request": "launch",
+            "mainClass": "convert",
+            "projectName": "convert_49b14350"
+        },
+        {
+            "type": "java",
             "name": "main",
             "request": "launch",
             "mainClass": "convert",
             "projectName": "convert project"
-     }
+        }
     ]
 }
